@@ -14,13 +14,13 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: coduhee's Tech Blog
+title: Joohee's Lab
 
 tagline: Exploring Software Quality and Test Automation
 
 description: >-
-  A personal tech blog about software testing,
-  QA engineering, test automation, and iOS development.
+ From Code to Quality
+ Exploring Software Testing, Automation & iOS Development
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
